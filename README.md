@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi there! 👋
 
-<!--
-**Tonyda27/Tonyda27** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an Aerospace Engineering student at the Instituto Tecnológico de Aeronáutica (ITA), Brazil, passionate about software engineering, game development, and building real-world products.
 
-Here are some ideas to get you started:
+## About me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Aerospace Engineering student at ITA.
+- Currently developing a 2D action-platformer using Godot.
+- Previous professional experience in equity research.
+- Fluent in English and Portuguese.
+- Interested in remote software engineering opportunities.
+
+## Languages & Technologies
+
+## Featured Projects
+
+### 2D Action Platformer
+
+An independently developed game featuring melee combat, platforming and custom gameplay mechanics.
+
+*GDScript · Godot · In development*
+
+## Current interests
+
+Software engineering, game development, scientific computing, simulation and product development.
