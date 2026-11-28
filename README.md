@@ -6,13 +6,13 @@ I'm an Aerospace Engineering student at the Instituto Tecnológico de Aeronáuti
 
 - Aerospace Engineering student at ITA.
 - Currently developing a 2D action-platformer using Godot.
-- Previous professional experience in equity research.
+- During my equity research internship, I used Excel to update financial models and compare company valuations.
 - Fluent in English and Portuguese.
 - Interested in remote software engineering opportunities.
 
 ## Languages & Technologies
 
-<kbd>Python</kbd> <kbd>C</kbd> <kbd>Java</kbd> <kbd>GDScript</kbd> <kbd>Godot</kbd> <kbd>Git</kbd>
+<kbd>Python</kbd> <kbd>C</kbd> <kbd>Java</kbd> <kbd>R</kbd> <kbd>MATLAB</kbd> <kbd>GDScript</kbd> <kbd>Godot</kbd> <kbd>Git</kbd>
 
 ## Featured Projects
 
