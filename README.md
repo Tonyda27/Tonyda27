@@ -12,6 +12,8 @@ I'm an Aerospace Engineering student at the Instituto Tecnológico de Aeronáuti
 
 ## Languages & Technologies
 
+<kbd>Python</kbd> <kbd>C</kbd> <kbd>Java</kbd> <kbd>GDScript</kbd> <kbd>Godot</kbd> <kbd>Git</kbd>
+
 ## Featured Projects
 
 ### 2D Action Platformer
