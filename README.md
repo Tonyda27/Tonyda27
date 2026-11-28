@@ -6,7 +6,7 @@ I'm an Aerospace Engineering student at the Instituto Tecnológico de Aeronáuti
 
 - Aerospace Engineering student at ITA.
 - Currently developing a 2D action-platformer using Godot.
-- I use spreadsheets across my engineering coursework and also used them as Sports Director at Atlética do ITA.
+- I use spreadsheets across my engineering coursework and also used them as Sports Director at AAAITA.
 - Fluent in English and Portuguese.
 - Interested in remote software engineering opportunities.
 
