@@ -6,7 +6,7 @@ I'm an Aerospace Engineering student at the Instituto Tecnológico de Aeronáuti
 
 - Aerospace Engineering student at ITA.
 - Currently developing a 2D action-platformer using Godot.
-- During my equity research internship, I used Excel to update financial models and compare company valuations.
+- I used spreadsheets in engineering courses such as Aircraft Structures (EST-25) and as Sports Director at Atlética do ITA.
 - Fluent in English and Portuguese.
 - Interested in remote software engineering opportunities.
 
