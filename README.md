@@ -22,6 +22,12 @@ An independently developed game featuring melee combat, platforming and custom g
 
 *GDScript · Godot · In development*
 
+### OrbitLab — Orbital Mission Planning Platform
+
+I'm designing a full-stack web application for orbital simulation and early spacecraft mission planning. The first workflow will compare two candidate low Earth orbits against an operating altitude band and produce a reproducible record of the analysis. I use an iterative V-model to trace stakeholder needs through requirements, design, and verification.
+
+*In design*
+
 ## Current interests
 
 Software engineering, game development, scientific computing, simulation and product development.
