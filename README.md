@@ -11,7 +11,9 @@ I'm an Aerospace Engineering student at the Instituto Tecnológico de Aeronáuti
 
 ## Languages & Technologies
 
-<kbd>Python</kbd> <kbd>C</kbd> <kbd>Java</kbd> <kbd>R</kbd> <kbd>MATLAB</kbd> <kbd>GDScript</kbd> <kbd>Godot</kbd> <kbd>Git</kbd>
+<kbd>Python</kbd> <kbd>C</kbd> <kbd>Java</kbd> <kbd>R</kbd> <kbd>MATLAB</kbd> <kbd>GDScript</kbd> <kbd>Godot</kbd> <kbd>Git</kbd> <kbd>Spreadsheets</kbd>
+
+I use spreadsheets across my engineering coursework and also used them as Sports Director at AAAITA.
 
 ## Featured Projects
 
