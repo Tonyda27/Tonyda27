@@ -27,6 +27,12 @@ I'm designing a full-stack web application for orbital simulation and early spac
 
 *In design*
 
+### InsightLab — Business Intelligence & Decision Support Platform
+
+I'm designing a business intelligence platform to turn raw business data into reproducible evidence for operational decisions. The proposed first use case is sales and fulfillment performance, with an emphasis on data quality and traceable metrics.
+
+*In concept development*
+
 ## Current interests
 
 Software engineering, game development, scientific computing, simulation and product development.
